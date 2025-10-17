@@ -1,0 +1,70 @@
+body {
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    margin: 0;
+}
+
+.calc {
+    width: 320px;
+    background: linear-gradient(180deg, #23292d, #2b3338);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 12px 30px rgba(0, 0, 0, 0.7);
+}
+
+.display {
+    height: 60px;
+    background: #3b4449;
+    border-radius: 8px;
+    margin-bottom: 16px;
+}
+
+.keys {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 14px;
+}
+
+.btn {
+    height: 64px;
+    border-radius: 10px;
+    background: linear-gradient(180deg, #39444b, #2f393f);
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.7),
+        inset 0 -4px 8px rgba(0, 0, 0, 0.5);
+    border: none;
+    color: #0f1a1c;
+    font-size: 18px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.1s ease, box-shadow 0.3s ease, text-shadow 0.3s ease;
+}
+
+.btn span {
+    transition: color 0.3s ease, text-shadow 0.3s ease;
+}
+
+
+.btn:hover {
+    transform: translateY(-3px);
+    box-shadow:
+        0 0 20px #35e6d8,
+        0 10px 20px rgba(0, 0, 0, 0.7),
+        inset 0 -4px 8px rgba(0, 0, 0, 0.6);
+}
+
+.btn:hover span {
+    color: #fff;
+    text-shadow: 0 0 12px #35e6d8, 0 0 5px #35e6d8;
+}
+
+
+.op {
+    background: linear-gradient(180deg, #3a464c, #30393f);
+}
+
+.equal {
+    grid-column: span 2;
+}
